@@ -752,7 +752,8 @@ footer {
 
 
 ## OUTPUT
-![alt text](<Screenshot 2026-12-13 153820.png>)
+<img width="1843" height="876" alt="Screenshot 2026-12-13 202724" src="https://github.com/user-attachments/assets/332f398c-dfe0-4d2d-9fed-a1a9c7216504" />
+
 
 
 ## RESULT
